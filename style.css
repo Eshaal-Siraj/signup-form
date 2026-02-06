@@ -1,0 +1,87 @@
+body {
+      font-family: system-ui, sans-serif;
+      background: #f6f7fb;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+    }
+
+    .step {
+      display: none;
+    }
+
+    .step[aria-hidden="false"] {
+      display: block;
+    }
+
+    label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+    }
+
+    .buttons {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    button {
+      padding: 0.6rem 1.2rem;
+      border: none;
+      border-radius: 6px;
+      background: #4f46e5;
+      color: white;
+      cursor: pointer;
+    }
+
+    button[disabled] {
+      background: #a5b4fc;
+      cursor: not-allowed;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.85rem;
+    }
+
+    .progress {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    .progress span {
+      padding: 0.3rem 0.6rem;
+      border-radius: 50%;
+      background: #e5e7eb;
+    }
+
+    .progress .active {
+      background: #4f46e5;
+      color: white;
+    }
+
+    img {
+      margin-top: 1rem;
+      max-width: 100px;
+      border-radius: 50%;
+    }

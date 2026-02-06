@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup-form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+  <form role="form" aria-labelledby="formTitle" novalidate>
+    <h1 id="formTitle">Signup</h1>
+
+    <div class="progress" aria-hidden="true">
+      <span class="active">1</span>
+      <span>2</span>
+      <span>3</span>
+    </div>
+
+    <section class="step" aria-hidden="false" aria-labelledby="step1Title">
+      <h2 id="step1Title">Account</h2>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" required />
+      <span class="error" id="emailError"></span>
+
+      <label for="password">Password</label>
+      <input id="password" type="password" required minlength="6" />
+      <button type="button" id="togglePassword">Show Password</button>
+      <span class="error" id="passwordError"></span>
+    </section>
+
+    <section class="step" aria-hidden="true" aria-labelledby="step2Title">
+      <h2 id="step2Title">Profile</h2>
+
+      <label for="name">Full Name</label>
+      <input id="name" type="text" required />
+      <span class="error" id="nameError"></span>
+
+      <label for="avatar">Avatar</label>
+      <input id="avatar" type="file" accept="image/*" />
+      <img id="preview" alt="Avatar preview" />
+    </section>
+
+    <section class="step" aria-hidden="true" aria-labelledby="step3Title">
+      <h2 id="step3Title">Confirm</h2>
+
+      <p><strong>Email:</strong> <span id="reviewEmail"></span></p>
+      <p><strong>Name:</strong> <span id="reviewName"></span></p>
+      <p>Review your information before submitting.</p>
+    </section>
+
+    <div class="buttons">
+      <button type="button" id="back" disabled>Back</button>
+      <button type="button" id="next">Next</button>
+    </div>
+  </form>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
